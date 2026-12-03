@@ -1,0 +1,12 @@
+# Raw data (download from the official SDNET2018 source, see README)
+dataset/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Heavy intermediate outputs
+eda/outputs/
