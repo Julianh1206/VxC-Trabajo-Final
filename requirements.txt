@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ipykernel
 nbconvert
 opencv-python<5
@@ -9,3 +10,18 @@ pandas
 matplotlib
 torch
 torchvision
+=======
+opencv-python
+numpy
+matplotlib
+pandas
+scikit-image
+jupyter
+ipykernel
+scipy
+statsmodels
+scikit-learn
+joblib
+torch
+jinja2
+>>>>>>> rama-julian-final
